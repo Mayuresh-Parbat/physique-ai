@@ -231,6 +231,40 @@ export default function Footer() {
               >
                 Privacy
               </Link>
+              
+              <Link
+                to="/"
+                className="text-slate-500 hover:text-white transition"
+              >
+                Terms
+              </Link>
+
+              <button
+                onClick={() =>
+                  window.scrollTo({
+                    top: 0,
+                    behavior: "smooth",
+                  })
+                }
+                className="text-slate-400 hover:text-cyan-400 transition"
+              >
+                Back to top ↑
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </footer>
+  );
+}
+
+
+
 
 
 
