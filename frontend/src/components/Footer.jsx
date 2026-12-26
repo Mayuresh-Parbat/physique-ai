@@ -102,4 +102,54 @@ export default function Footer() {
                   <span>
                     {link.name}
                   </span>
+                  
+                  <ArrowUpRight
+                    size={14}
+                    className="opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 text-cyan-400 transition"
+                  />
+
+                </Link>
+
+              ))}
+
+            </div>
+
+          </div>
+
+
+          {/* PLATFORM */}
+
+          <div>
+
+            <h3 className="text-sm font-semibold uppercase tracking-[3px] text-white mb-7">
+              Platform
+            </h3>
+
+            <div className="space-y-4">
+
+              {platformLinks.map((link) => (
+
+                <Link
+                  key={link.name}
+                  to={link.path}
+                  className="group flex items-center gap-1 text-slate-400 hover:text-white transition"
+                >
+
+                  <span>
+                    {link.name}
+                  </span>
+
+                  <ArrowUpRight
+                    size={14}
+                    className="opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 text-cyan-400 transition"
+                  />
+
+                </Link>
+
+              ))}
+
+            </div>
+
+          </div>
+
 
