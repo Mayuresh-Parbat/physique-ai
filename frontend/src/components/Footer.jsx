@@ -61,3 +61,45 @@ export default function Footer() {
               personalized workouts, nutrition,
               body insights and everyday progress.
             </p>
+            
+
+            <a
+              href="mailto:support@physiqueai.com"
+              className="inline-flex items-center gap-3 mt-7 text-sm text-slate-300 hover:text-cyan-400 transition"
+            >
+
+
+              <Mail size={17} />
+
+              <span>
+                support@physiqueai.com
+              </span>
+
+            </a>
+
+          </div>
+
+
+          {/* PRODUCT */}
+
+          <div>
+
+
+            <h3 className="text-sm font-semibold uppercase tracking-[3px] text-white mb-7">
+              Product
+            </h3>
+
+            <div className="space-y-4">
+
+              {productLinks.map((link) => (
+
+                <Link
+                  key={link.name}
+                  to={link.path}
+                  className="group flex items-center gap-1 text-slate-400 hover:text-white transition"
+                >
+
+                  <span>
+                    {link.name}
+                  </span>
+
