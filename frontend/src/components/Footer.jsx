@@ -178,6 +178,59 @@ export default function Footer() {
               >
                 IG
               </a>
+              
+
+              {/* LinkedIn */}
+
+              <a
+                href="#"
+                aria-label="LinkedIn"
+                className="w-11 h-11 rounded-xl border border-white/10 bg-white/[0.03] flex items-center justify-center text-slate-400 text-sm font-bold hover:text-cyan-400 hover:border-cyan-400/30 hover:bg-cyan-400/5 transition"
+              >
+                in
+              </a>
+
+
+              {/* GitHub */}
+
+              <a
+                href="#"
+                aria-label="GitHub"
+                className="w-11 h-11 rounded-xl border border-white/10 bg-white/[0.03] flex items-center justify-center text-slate-400 text-sm font-bold hover:text-cyan-400 hover:border-cyan-400/30 hover:bg-cyan-400/5 transition"
+              >
+                GH
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      {/* BOTTOM BAR */}
+
+      <div className="border-t border-white/10">
+
+        <div className="max-w-7xl mx-auto px-6 lg:px-10 py-6">
+
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+
+            <p className="text-sm text-slate-500">
+              © 2026 PhysiqueAI. All rights reserved.
+            </p>
+
+
+            <div className="flex items-center gap-6 text-sm">
+
+              <Link
+                to="/"
+                className="text-slate-500 hover:text-white transition"
+              >
+                Privacy
+              </Link>
 
 
 
