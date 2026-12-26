@@ -27,3 +27,37 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10 py-20 lg:py-24">
 
         <div className="grid lg:grid-cols-[1.6fr_1fr_1fr_1fr] gap-14 lg:gap-20">
+          
+          {/* BRAND */}
+
+          <div className="max-w-sm">
+
+            <Link
+              to="/"
+              className="inline-flex items-center gap-3 group"
+            >
+
+              <div className="w-11 h-11 rounded-2xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center group-hover:bg-cyan-400/20 transition">
+
+                <Dumbbell
+                  size={22}
+                  className="text-cyan-400"
+                />
+
+              </div>
+
+              <span className="text-3xl font-black tracking-tight">
+                Physique
+                <span className="text-cyan-400">
+                  AI
+                </span>
+              </span>
+
+            </Link>
+
+
+            <p className="mt-7 text-slate-400 leading-7 text-[15px]">
+              Your intelligent fitness companion for
+              personalized workouts, nutrition,
+              body insights and everyday progress.
+            </p>
