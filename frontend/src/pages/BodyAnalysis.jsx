@@ -298,3 +298,124 @@ function BodyAnalysis() {
               </div>
 
             </div>
+            
+            <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+
+              <div className="flex items-center gap-3 mb-6">
+
+                <Target
+                  className="text-cyan-400"
+                  size={22}
+                />
+
+                <h2 className="text-2xl font-bold">
+                  AI Recommendations
+                </h2>
+
+              </div>
+
+              <div className="space-y-4">
+
+                <Recommendation
+                  text={`Consume around ${protein}g protein daily for optimal muscle recovery.`}
+                />
+
+                <Recommendation
+                  text="Train with progressive overload 4-5 days per week."
+                />
+
+                <Recommendation
+                  text={`Drink at least ${water} litres of water daily.`}
+                />
+
+                <Recommendation
+                  text="Aim for 7-8 hours of quality sleep every night."
+                />
+
+                <Recommendation
+                  text="Track your body measurements every two weeks."
+                />
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </main>
+
+    </div>
+
+  );
+}
+
+function InputField({
+  icon,
+  label,
+  value,
+  setValue,
+}) {
+  return (
+
+    <div>
+
+      <label className="flex items-center gap-2 mb-3">
+
+        <span className="text-cyan-400">
+
+          {icon}
+
+        </span>
+
+        {label}
+
+      </label>
+
+      <input
+        type="number"
+        value={value}
+        onChange={(e) =>
+          setValue(Number(e.target.value))
+        }
+        className="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 outline-none focus:border-cyan-400"
+      />
+
+    </div>
+
+  );
+}
+
+function Metric({
+  title,
+  value,
+}) {
+  return (
+
+    <div className="bg-slate-950 border border-slate-800 rounded-2xl p-5 hover:border-cyan-500 transition">
+
+      <p className="text-slate-400 text-sm">
+        {title}
+      </p>
+
+      <h3 className="text-2xl font-bold mt-2">
+        {value}
+      </h3>
+
+    </div>
+
+  );
+}
+
+function MacroBar({
+  title,
+  value,
+  max,
+  color,
+}) {
+
+  const percent = Math.min(
+    (value / max) * 100,
+    100
+  );
