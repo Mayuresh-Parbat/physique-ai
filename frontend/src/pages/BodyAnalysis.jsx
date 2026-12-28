@@ -194,3 +194,107 @@ function BodyAnalysis() {
             </div>
 
           </div>
+          
+          {/* RIGHT PANEL */}
+
+          <div className="space-y-6">
+
+            <div className="rounded-3xl bg-gradient-to-r from-cyan-500 to-blue-600 p-8">
+
+              <p className="opacity-90">
+                AI Health Score
+              </p>
+
+              <h2 className="text-7xl font-black mt-2">
+                {healthScore}
+              </h2>
+
+              <p className="mt-3">
+                Excellent Condition
+              </p>
+
+            </div>
+
+            <div className="grid grid-cols-2 gap-5">
+
+              <Metric
+                title="BMI"
+                value={bmi}
+              />
+
+              <Metric
+                title="Status"
+                value={bmiStatus}
+              />
+
+              <Metric
+                title="Protein"
+                value={`${protein} g`}
+              />
+
+              <Metric
+                title="Water"
+                value={`${water} L`}
+              />
+
+            </div>
+
+                        <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+
+              <h2 className="text-2xl font-bold mb-6">
+                Daily Nutrition
+              </h2>
+
+              <div className="grid md:grid-cols-3 gap-4">
+
+                <Metric
+                  title="Maintenance"
+                  value={`${maintenanceCalories} kcal`}
+                />
+
+                <Metric
+                  title="Fat Loss"
+                  value={`${fatLossCalories} kcal`}
+                />
+
+                <Metric
+                  title="Muscle Gain"
+                  value={`${muscleGainCalories} kcal`}
+                />
+
+              </div>
+
+            </div>
+
+            <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+
+              <h2 className="text-2xl font-bold mb-6">
+                Daily Macros
+              </h2>
+
+              <div className="space-y-5">
+
+                <MacroBar
+                  title="Protein"
+                  value={protein}
+                  max={220}
+                  color="bg-cyan-400"
+                />
+
+                <MacroBar
+                  title="Carbohydrates"
+                  value={carbs}
+                  max={400}
+                  color="bg-orange-400"
+                />
+
+                <MacroBar
+                  title="Healthy Fats"
+                  value={fats}
+                  max={100}
+                  color="bg-pink-400"
+                />
+
+              </div>
+
+            </div>
