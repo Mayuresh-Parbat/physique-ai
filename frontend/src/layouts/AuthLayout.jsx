@@ -39,3 +39,30 @@ function AuthLayout({ children }) {
               AI
             </span>
           </h1>
+          
+          <p className="text-slate-400 text-xl leading-relaxed mb-10">
+            Personalized fitness intelligence powered by AI,
+            body analysis, smart nutrition planning,
+            and adaptive workout systems.
+          </p>
+
+          <img
+            src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200"
+            alt="Fitness"
+            className="rounded-3xl border border-white/10 shadow-xl"
+          />
+
+        </motion.div>
+
+      </div>
+
+      {/* RIGHT SIDE */}
+      <div className="w-full lg:w-1/2 flex items-center justify-center px-8 lg:px-20 pt-24 relative z-10">
+        {children}
+      </div>
+
+    </div>
+  );
+}
+
+export default AuthLayout;
