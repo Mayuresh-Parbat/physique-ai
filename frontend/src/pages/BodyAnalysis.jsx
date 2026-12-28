@@ -419,3 +419,53 @@ function MacroBar({
     (value / max) * 100,
     100
   );
+  
+  return (
+
+    <div>
+
+      <div className="flex justify-between mb-2">
+
+        <span>
+          {title}
+        </span>
+
+        <span className="text-cyan-400">
+          {value} g
+        </span>
+
+      </div>
+
+      <div className="h-3 rounded-full bg-slate-800">
+
+        <div
+          className={`h-3 rounded-full ${color}`}
+          style={{
+            width: `${percent}%`,
+          }}
+        />
+
+      </div>
+
+    </div>
+
+  );
+}
+
+function Recommendation({
+  text,
+}) {
+
+  return (
+
+    <div className="bg-slate-950 border border-slate-800 rounded-xl p-4 hover:border-cyan-500 transition">
+
+      {text}
+
+    </div>
+
+  );
+
+}
+
+export default BodyAnalysis;
