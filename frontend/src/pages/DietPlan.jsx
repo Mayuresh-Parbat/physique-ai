@@ -253,3 +253,222 @@ function DietPlan() {
           fats: 22,
         },
       ],
+      
+      snack: [
+        {
+          name: "Greek Yogurt Protein Bowl",
+          foods: [
+            "Greek yogurt",
+            "Almonds",
+            "Seeds",
+            "Berries",
+          ],
+          calories: 350,
+          protein: 25,
+          carbs: 28,
+          fats: 15,
+        },
+        {
+          name: "Egg & Toast Snack",
+          foods: [
+            "2 boiled eggs",
+            "2 whole wheat toast",
+            "Curd",
+          ],
+          calories: 330,
+          protein: 22,
+          carbs: 30,
+          fats: 13,
+        },
+        {
+          name: "Paneer Snack Bowl",
+          foods: [
+            "100g paneer",
+            "Vegetables",
+            "Curd",
+          ],
+          calories: 360,
+          protein: 27,
+          carbs: 14,
+          fats: 22,
+        },
+      ],
+
+      dinner: [
+        {
+          name: "Paneer Roti Dinner",
+          foods: [
+            "3 rotis",
+            "Paneer bhurji",
+            "Vegetable sabzi",
+            "Salad",
+          ],
+          calories: 620,
+          protein: 36,
+          carbs: 70,
+          fats: 20,
+        },
+        {
+          name: "Dal Rice Dinner",
+          foods: [
+            "Rice",
+            "Dal",
+            "Paneer",
+            "Mixed vegetables",
+            "Salad",
+          ],
+          calories: 610,
+          protein: 34,
+          carbs: 78,
+          fats: 18,
+        },
+        {
+          name: "High Protein Khichdi",
+          foods: [
+            "Moong dal",
+            "Rice",
+            "Paneer",
+            "Vegetables",
+            "Curd",
+          ],
+          calories: 590,
+          protein: 35,
+          carbs: 73,
+          fats: 17,
+        },
+      ],
+    },
+
+    "Vegetarian + Eggs": {
+      breakfast: [
+        {
+          name: "Egg & Oats Power Breakfast",
+          foods: [
+            "60g oats",
+            "2 eggs",
+            "Greek yogurt",
+            "Almonds",
+          ],
+          calories: 540,
+          protein: 32,
+          carbs: 50,
+          fats: 21,
+        },
+      ],
+
+      lunch: [
+        {
+          name: "Egg Paneer Rice Bowl",
+          foods: [
+            "Rice",
+            "2 eggs",
+            "Paneer",
+            "Dal",
+            "Vegetables",
+          ],
+          calories: 700,
+          protein: 42,
+          carbs: 78,
+          fats: 23,
+        },
+      ],
+
+      snack: [
+        {
+          name: "Egg Toast Snack",
+          foods: [
+            "2 boiled eggs",
+            "Whole wheat toast",
+            "Curd",
+          ],
+          calories: 330,
+          protein: 22,
+          carbs: 30,
+          fats: 13,
+        },
+      ],
+
+      dinner: [
+        {
+          name: "Egg Paneer Roti Plate",
+          foods: [
+            "3 rotis",
+            "2 eggs",
+            "Paneer bhurji",
+            "Salad",
+          ],
+          calories: 650,
+          protein: 40,
+          carbs: 65,
+          fats: 23,
+        },
+      ],
+    },
+
+    "Non-Vegetarian": {
+      breakfast: [
+        {
+          name: "Egg Protein Breakfast",
+          foods: [
+            "3 eggs",
+            "Oats",
+            "Greek yogurt",
+            "Fruit",
+          ],
+          calories: 540,
+          protein: 34,
+          carbs: 52,
+          fats: 20,
+        },
+      ],
+
+      lunch: [
+        {
+          name: "Chicken Rice Bowl",
+          foods: [
+            "150g chicken breast",
+            "Rice",
+            "Vegetables",
+            "Salad",
+            "Curd",
+          ],
+          calories: 650,
+          protein: 52,
+          carbs: 72,
+          fats: 15,
+        },
+      ],
+
+      snack: [
+        {
+          name: "Chicken Sandwich",
+          foods: [
+            "Whole wheat bread",
+            "Chicken",
+            "Vegetables",
+            "Curd",
+          ],
+          calories: 380,
+          protein: 31,
+          carbs: 38,
+          fats: 12,
+        },
+      ],
+
+      dinner: [
+        {
+          name: "Chicken Roti Dinner",
+          foods: [
+            "150g chicken",
+            "3 rotis",
+            "Vegetable sabzi",
+            "Salad",
+          ],
+          calories: 630,
+          protein: 50,
+          carbs: 62,
+          fats: 17,
+        },
+      ],
+    },
+  };
