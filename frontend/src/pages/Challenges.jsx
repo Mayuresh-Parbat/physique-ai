@@ -252,3 +252,75 @@ function ChallengeCard({
     </div>
   );
 }
+
+function WeeklyCard({
+  title,
+  progress,
+  current,
+}) {
+  return (
+    <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+
+      <h3 className="font-bold mb-3">
+        {title}
+      </h3>
+
+      <p className="text-slate-400 mb-4">
+        {current}
+      </p>
+
+      <div className="h-3 bg-slate-800 rounded-full">
+
+        <div
+          className="h-3 bg-green-500 rounded-full"
+          style={{
+            width: `${progress}%`,
+          }}
+        />
+
+      </div>
+
+    </div>
+  );
+}
+
+function Badge({
+  emoji,
+  title,
+}) {
+  return (
+    <div className="bg-slate-800 rounded-2xl p-4 flex items-center gap-4">
+
+      <div className="text-3xl">
+        {emoji}
+      </div>
+
+      <div className="font-semibold">
+        {title}
+      </div>
+
+    </div>
+  );
+}
+
+function Leader({
+  rank,
+  name,
+  xp,
+}) {
+  return (
+    <div className="flex justify-between bg-slate-800 rounded-2xl p-4">
+
+      <div>
+        #{rank} {name}
+      </div>
+
+      <div className="text-cyan-400">
+        {xp} XP
+      </div>
+
+    </div>
+  );
+}
+
+export default Challenges;
