@@ -556,6 +556,53 @@ function DietPlan() {
     mealsPerDay,
     generated,
   ]);
+  
+
+  return (
+    <div className="min-h-screen bg-[#050816] text-white">
+
+      {/* =====================================================
+          NAVBAR
+      ===================================================== */}
+
+      <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-[#050816]/90 backdrop-blur-xl">
+
+        <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+
+          <Link
+            to="/"
+            className="flex items-center gap-2 text-slate-300 hover:text-white transition"
+          >
+            <ArrowLeft size={18} />
+
+            <span className="text-sm font-medium">
+              Back to Home
+            </span>
+          </Link>
+
+
+          <Link
+            to="/"
+            className="text-xl font-bold"
+          >
+            Physique
+            <span className="text-cyan-400">
+              AI
+            </span>
+          </Link>
+
+
+          <Link
+            to="/dashboard"
+            className="text-sm text-slate-400 hover:text-cyan-400 transition"
+          >
+            Dashboard
+          </Link>
+
+        </div>
+
+      </header>
+
 
 
 
