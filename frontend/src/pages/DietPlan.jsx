@@ -661,6 +661,40 @@ function DietPlan() {
           </div>
 
         </section>
+        
+
+        {/* ===================================================
+            PROFILE + TARGET
+        =================================================== */}
+
+        <section className="grid xl:grid-cols-[1.05fr_0.95fr] gap-5 mb-6">
+
+          {/* PROFILE */}
+
+          <div className="rounded-3xl border border-slate-800 bg-slate-900/70 p-5 sm:p-7">
+
+            <div className="flex items-center gap-3 mb-6">
+
+              <div className="w-11 h-11 rounded-xl bg-cyan-400/10 text-cyan-400 flex items-center justify-center">
+
+                <Calculator size={20} />
+
+              </div>
+
+              <div>
+
+                <h2 className="text-xl font-bold">
+                  Your Nutrition Profile
+                </h2>
+
+                <p className="text-sm text-slate-500">
+                  Give PhysiqueAI enough context to personalize your plan.
+                </p>
+
+              </div>
+
+            </div>
+
 
 
 
