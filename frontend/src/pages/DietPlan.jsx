@@ -629,6 +629,39 @@ function DietPlan() {
                 </span>
 
               </div>
+              
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight">
+                Your Personalized
+                <span className="text-cyan-400">
+                  {" "}Diet Plan
+                </span>
+              </h1>
+
+              <p className="text-slate-400 text-base sm:text-lg mt-3 max-w-2xl">
+                Build a nutrition plan around your body,
+                training goal, food preferences and daily
+                lifestyle.
+              </p>
+
+            </div>
+
+
+            <div className="flex items-center gap-3">
+
+              <div className="hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-xl border border-cyan-400/20 bg-cyan-400/5 text-cyan-300 text-sm">
+
+                <Sparkles size={16} />
+
+                Personalized Engine
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
 
 
 
