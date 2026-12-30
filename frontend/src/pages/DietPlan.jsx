@@ -694,6 +694,81 @@ function DietPlan() {
               </div>
 
             </div>
+            
+
+            <div className="grid sm:grid-cols-2 gap-4">
+
+              <InputField
+                label="Weight"
+                suffix="kg"
+                value={weight}
+                setValue={setWeight}
+              />
+
+              <InputField
+                label="Height"
+                suffix="cm"
+                value={height}
+                setValue={setHeight}
+              />
+
+              <InputField
+                label="Age"
+                suffix="years"
+                value={age}
+                setValue={setAge}
+              />
+
+
+              <SelectField
+                label="Gender"
+                value={gender}
+                setValue={setGender}
+                options={[
+                  "Male",
+                  "Female",
+                ]}
+              />
+
+
+              <SelectField
+                label="Activity Level"
+                value={activity}
+                setValue={setActivity}
+                options={[
+                  "Sedentary",
+                  "Lightly Active",
+                  "Moderately Active",
+                  "Very Active",
+                  "Extremely Active",
+                ]}
+              />
+
+
+              <SelectField
+                label="Primary Goal"
+                value={goal}
+                setValue={setGoal}
+                options={[
+                  "Muscle Gain",
+                  "Fat Loss",
+                  "Maintenance",
+                ]}
+              />
+
+
+              <SelectField
+                label="Diet Preference"
+                value={diet}
+                setValue={setDiet}
+                options={[
+                  "Vegetarian",
+                  "Vegetarian + Eggs",
+                  "Non-Vegetarian",
+                ]}
+              />
+
+
 
 
 
