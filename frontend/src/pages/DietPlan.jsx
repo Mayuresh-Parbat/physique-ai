@@ -602,6 +602,33 @@ function DietPlan() {
         </div>
 
       </header>
+      
+
+      {/* =====================================================
+          MAIN
+      ===================================================== */}
+
+      <main className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-10">
+
+        {/* ===================================================
+            HERO
+        =================================================== */}
+
+        <section className="mb-8">
+
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+
+            <div>
+
+              <div className="flex items-center gap-2 text-cyan-400 mb-3">
+
+                <Brain size={19} />
+
+                <span className="text-sm font-semibold uppercase tracking-[0.18em]">
+                  AI Nutrition Intelligence
+                </span>
+
+              </div>
 
 
 
