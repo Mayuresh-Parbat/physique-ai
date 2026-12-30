@@ -472,3 +472,47 @@ function DietPlan() {
       ],
     },
   };
+  
+
+  /* =========================================================
+     GENERATE MEALS
+  ========================================================= */
+
+  const meals = useMemo(() => {
+    const database =
+      mealDatabase[diet] ||
+      mealDatabase["Vegetarian"];
+
+    return [
+      {
+        type: "Breakfast",
+        time: "08:00 AM",
+        data: database.breakfast[0],
+      },
+      {
+        type: "Lunch",
+        time: "01:00 PM",
+        data: database.lunch[0],
+      },
+      ...(mealsPerDay >= 4
+        ? [
+            {
+              type: "Snack",
+              time: "05:00 PM",
+              data: database.snack[0],
+            },
+          ]
+        : []),
+      {
+        type: "Dinner",
+        time: "08:30 PM",
+        data: database.dinner[0],
+      },
+    ];
+  }, [
+    diet,
+    mealsPerDay,
+    generated,
+  ]);
+
+
