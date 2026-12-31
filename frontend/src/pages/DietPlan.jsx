@@ -1021,6 +1021,52 @@ function DietPlan() {
           </div>
 
         </section>
+        
+
+        {/* ===================================================
+            MEAL PLAN
+        =================================================== */}
+
+        <section>
+
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
+
+            <div>
+
+              <div className="flex items-center gap-2 text-cyan-400 mb-2">
+
+                <Utensils size={18} />
+
+                <span className="text-sm font-semibold uppercase tracking-[0.15em]">
+                  Today's Nutrition
+                </span>
+
+              </div>
+
+              <h2 className="text-3xl sm:text-4xl font-black">
+                Your Meal Plan
+              </h2>
+
+              <p className="text-slate-500 mt-1">
+                Designed around your current profile.
+              </p>
+
+            </div>
+
+
+            <button
+              onClick={generatePlan}
+              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-900 text-slate-300 hover:text-white hover:border-cyan-400/40 transition"
+            >
+
+              <RefreshCw size={16} />
+
+              Regenerate
+
+            </button>
+
+          </div>
+
 
 
 
