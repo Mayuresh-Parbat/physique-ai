@@ -914,6 +914,56 @@ function DietPlan() {
                   </p>
 
                 </div>
+                
+                <span className="text-cyan-400 font-bold">
+                  {Math.round(
+                    (completedMealCount /
+                      meals.length) *
+                      100
+                  )}%
+                </span>
+
+              </div>
+
+
+              <div className="h-2.5 bg-slate-800 rounded-full overflow-hidden">
+
+                <div
+                  className="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-500"
+                  style={{
+                    width: `${
+                      (completedMealCount /
+                        meals.length) *
+                      100
+                    }%`,
+                  }}
+                />
+
+              </div>
+
+
+              <div className="flex justify-between mt-4 text-xs text-slate-500">
+
+                <span>
+                  Planned calories
+                </span>
+
+                <span>
+                  {meals.reduce(
+                    (total, meal) =>
+                      total +
+                      meal.data.calories,
+                    0
+                  )} kcal
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
 
 
 
