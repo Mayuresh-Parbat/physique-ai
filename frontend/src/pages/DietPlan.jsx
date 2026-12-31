@@ -835,6 +835,40 @@ function DietPlan() {
             </button>
 
           </div>
+          
+
+          {/* TARGET PANEL */}
+
+          <div className="space-y-5">
+
+            <div className="rounded-3xl border border-cyan-400/20 bg-gradient-to-br from-cyan-500/10 via-slate-900 to-blue-500/10 p-6 sm:p-7">
+
+              <div className="flex items-center justify-between">
+
+                <div>
+
+                  <p className="text-sm text-slate-400">
+                    Recommended Daily Target
+                  </p>
+
+                  <h2 className="text-4xl sm:text-5xl font-black mt-2">
+                    {targetCalories}
+                    <span className="text-lg font-medium text-slate-400 ml-2">
+                      kcal
+                    </span>
+                  </h2>
+
+                </div>
+
+                <div className="w-14 h-14 rounded-2xl bg-cyan-400/10 text-cyan-400 flex items-center justify-center">
+
+                  <Flame size={27} />
+
+                </div>
+
+              </div>
+
+
 
 
 
