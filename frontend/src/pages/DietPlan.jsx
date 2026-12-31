@@ -867,6 +867,54 @@ function DietPlan() {
                 </div>
 
               </div>
+              
+              <div className="grid grid-cols-2 gap-3 mt-7">
+
+                <TargetCard
+                  label="Protein"
+                  value={`${protein} g`}
+                  icon={<Target size={16} />}
+                />
+
+                <TargetCard
+                  label="Carbs"
+                  value={`${carbs} g`}
+                  icon={<Leaf size={16} />}
+                />
+
+                <TargetCard
+                  label="Fats"
+                  value={`${fat} g`}
+                  icon={<Flame size={16} />}
+                />
+
+                <TargetCard
+                  label="Water"
+                  value={`${water} ml`}
+                  icon={<Droplets size={16} />}
+                />
+
+              </div>
+
+            </div>
+
+
+            <div className="rounded-3xl border border-slate-800 bg-slate-900/70 p-6">
+
+              <div className="flex items-center justify-between mb-4">
+
+                <div>
+
+                  <p className="text-sm text-slate-400">
+                    Daily Plan Progress
+                  </p>
+
+                  <p className="text-xl font-bold mt-1">
+                    {completedMealCount}/{meals.length} meals
+                  </p>
+
+                </div>
+
 
 
 
