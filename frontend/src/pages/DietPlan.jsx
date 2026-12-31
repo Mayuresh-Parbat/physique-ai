@@ -767,6 +767,44 @@ function DietPlan() {
                   "Non-Vegetarian",
                 ]}
               />
+              
+              <SelectField
+                label="Meals Per Day"
+                value={mealsPerDay}
+                setValue={setMealsPerDay}
+                options={[
+                  3,
+                  4,
+                ]}
+              />
+
+
+              <SelectField
+                label="Food Budget"
+                value={budget}
+                setValue={setBudget}
+                options={[
+                  "Low",
+                  "Moderate",
+                  "Flexible",
+                ]}
+              />
+
+
+              <SelectField
+                label="Cooking Time"
+                value={cookingTime}
+                setValue={setCookingTime}
+                options={[
+                  "15 minutes",
+                  "30 minutes",
+                  "60+ minutes",
+                ]}
+              />
+
+            </div>
+
+
 
 
 
