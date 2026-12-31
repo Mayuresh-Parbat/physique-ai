@@ -964,6 +964,63 @@ function DietPlan() {
           </div>
 
         </section>
+        
+
+        {/* ===================================================
+            AI INSIGHTS
+        =================================================== */}
+
+        <section className="rounded-3xl border border-slate-800 bg-slate-900/70 p-5 sm:p-7 mb-6">
+
+          <div className="flex items-center gap-3 mb-5">
+
+            <div className="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center">
+
+              <Brain size={20} />
+
+            </div>
+
+            <div>
+
+              <h2 className="text-xl font-bold">
+                PhysiqueAI Insights
+              </h2>
+
+              <p className="text-sm text-slate-500">
+                What your current profile suggests
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div className="grid md:grid-cols-3 gap-4">
+
+            <Insight
+              title="Goal"
+              text={
+                goal === "Muscle Gain"
+                  ? "Prioritize adequate calories and protein while supporting resistance training."
+                  : goal === "Fat Loss"
+                  ? "Use a moderate calorie deficit while keeping protein high."
+                  : "Keep intake close to estimated maintenance and monitor trends."
+              }
+            />
+
+            <Insight
+              title="Protein"
+              text={`Your starting protein target is approximately ${protein}g/day based on your current body weight and goal.`}
+            />
+
+            <Insight
+              title="Hydration"
+              text={`A starting hydration target is approximately ${water}ml/day. Increase needs when training or sweating heavily.`}
+            />
+
+          </div>
+
+        </section>
 
 
 
