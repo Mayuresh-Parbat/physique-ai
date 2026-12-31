@@ -803,6 +803,39 @@ function DietPlan() {
               />
 
             </div>
+            
+            <div className="mt-4">
+
+              <label className="block text-sm text-slate-400 mb-2">
+                Foods to avoid / allergies
+              </label>
+
+              <input
+                type="text"
+                value={avoidFoods}
+                onChange={(e) =>
+                  setAvoidFoods(e.target.value)
+                }
+                placeholder="e.g. peanuts, lactose, mushrooms..."
+                className="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-600 outline-none focus:border-cyan-400/60 transition"
+              />
+
+            </div>
+
+
+            <button
+              onClick={generatePlan}
+              className="w-full mt-5 inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-cyan-500 text-black font-bold hover:bg-cyan-400 transition shadow-lg shadow-cyan-500/10"
+            >
+
+              <Sparkles size={18} />
+
+              Generate My AI Diet Plan
+
+            </button>
+
+          </div>
+
 
 
 
