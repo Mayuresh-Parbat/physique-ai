@@ -1089,6 +1089,28 @@ function DietPlan() {
           </div>
 
         </section>
+        
+
+        {/* ===================================================
+            FOOTNOTE
+        =================================================== */}
+
+        <div className="mt-8 text-xs text-slate-600 leading-relaxed max-w-4xl">
+
+          PhysiqueAI provides estimated nutrition targets for
+          general fitness planning. Individual calorie needs,
+          medical conditions, allergies, medications and eating
+          disorders require assessment by an appropriately
+          qualified healthcare or nutrition professional.
+
+        </div>
+
+      </main>
+
+    </div>
+  );
+}
+
 
 
 
