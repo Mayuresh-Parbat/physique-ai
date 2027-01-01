@@ -1066,6 +1066,30 @@ function DietPlan() {
             </button>
 
           </div>
+          
+
+          <div className="grid lg:grid-cols-2 gap-5">
+
+            {generated &&
+              meals.map((meal, index) => (
+
+                <MealCard
+                  key={`${meal.type}-${index}`}
+                  meal={meal}
+                  completed={
+                    completedMeals[index]
+                  }
+                  onComplete={() =>
+                    toggleMeal(index)
+                  }
+                />
+
+              ))}
+
+          </div>
+
+        </section>
+
 
 
 
