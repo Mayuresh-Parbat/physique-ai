@@ -1112,6 +1112,46 @@ function DietPlan() {
 }
 
 
+/* =============================================================
+   INPUT FIELD
+============================================================= */
+
+function InputField({
+  label,
+  suffix,
+  value,
+  setValue,
+}) {
+  return (
+    <div>
+
+      <label className="block text-sm text-slate-400 mb-2">
+        {label}
+      </label>
+
+      <div className="relative">
+
+        <input
+          type="number"
+          value={value}
+          onChange={(e) =>
+            setValue(e.target.value)
+          }
+          className="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 pr-16 text-white outline-none focus:border-cyan-400/60 transition"
+        />
+
+        <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-600">
+          {suffix}
+        </span>
+
+      </div>
+
+    </div>
+  );
+}
+
+
+
 
 
 
