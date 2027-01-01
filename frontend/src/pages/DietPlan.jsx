@@ -1348,6 +1348,64 @@ function MealCard({
           </button>
 
         </div>
+        
+
+        <div className="mt-5">
+
+          <h4 className="text-lg font-semibold">
+            {data.name}
+          </h4>
+
+          <div className="space-y-2 mt-4">
+
+            {data.foods.map(
+              (food, index) => (
+
+                <div
+                  key={index}
+                  className="flex items-center gap-3 text-sm text-slate-300"
+                >
+
+                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
+
+                  {food}
+
+                </div>
+
+              )
+            )}
+
+          </div>
+
+        </div>
+
+
+        {/* MACROS */}
+
+        <div className="grid grid-cols-4 gap-2 mt-6">
+
+          <Macro
+            label="Calories"
+            value={data.calories}
+          />
+
+          <Macro
+            label="Protein"
+            value={`${data.protein}g`}
+          />
+
+          <Macro
+            label="Carbs"
+            value={`${data.carbs}g`}
+          />
+
+          <Macro
+            label="Fat"
+            value={`${data.fats}g`}
+          />
+
+        </div>
+
 
 
 
