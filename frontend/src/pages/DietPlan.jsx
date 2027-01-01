@@ -1151,6 +1151,55 @@ function InputField({
 }
 
 
+/* =============================================================
+   SELECT FIELD
+============================================================= */
+
+function SelectField({
+  label,
+  value,
+  setValue,
+  options,
+}) {
+  return (
+    <div>
+
+      <label className="block text-sm text-slate-400 mb-2">
+        {label}
+      </label>
+
+      <select
+        value={value}
+        onChange={(e) =>
+          setValue(
+            typeof options[0] === "number"
+              ? Number(e.target.value)
+              : e.target.value
+          )
+        }
+        className="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white outline-none focus:border-cyan-400/60 transition"
+      >
+
+        {options.map((option) => (
+
+          <option
+            key={option}
+            value={option}
+          >
+            {option}
+          </option>
+
+        ))}
+
+      </select>
+
+    </div>
+  );
+}
+
+
+
+
 
 
 
