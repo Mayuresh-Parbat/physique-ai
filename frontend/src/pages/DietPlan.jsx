@@ -1258,6 +1258,99 @@ function TargetCard({
 }
 
 
+/* =============================================================
+   INSIGHT
+============================================================= */
+
+function Insight({
+  title,
+  text,
+}) {
+  return (
+    <div className="rounded-2xl bg-slate-950/70 border border-slate-800 p-5">
+
+      <div className="flex items-center gap-2 mb-3">
+
+        <Sparkles
+          size={16}
+          className="text-cyan-400"
+        />
+
+        <h3 className="font-semibold">
+          {title}
+        </h3>
+
+      </div>
+
+      <p className="text-sm text-slate-400 leading-6">
+        {text}
+      </p>
+
+    </div>
+  );
+}
+
+
+/* =============================================================
+   MEAL CARD
+============================================================= */
+
+function MealCard({
+  meal,
+  completed,
+  onComplete,
+}) {
+  const data = meal.data;
+
+  return (
+    <div
+      className={`rounded-3xl border overflow-hidden transition ${
+        completed
+          ? "border-green-500/30 bg-green-500/5"
+          : "border-slate-800 bg-slate-900/70"
+      }`}
+    >
+
+      <div className="p-6">
+
+        <div className="flex items-start justify-between gap-4">
+
+          <div>
+
+            <div className="flex items-center gap-2 text-cyan-400 mb-2">
+
+              <Clock3 size={15} />
+
+              <span className="text-xs uppercase tracking-wider">
+                {meal.time}
+              </span>
+
+            </div>
+
+            <h3 className="text-2xl font-bold">
+              {meal.type}
+            </h3>
+
+          </div>
+
+
+          <button
+            onClick={onComplete}
+            className={`w-10 h-10 rounded-xl border flex items-center justify-center transition ${
+              completed
+                ? "bg-green-500 border-green-400 text-black"
+                : "bg-slate-950 border-slate-700 text-slate-500 hover:text-white hover:border-cyan-400/50"
+            }`}
+          >
+
+            <Check size={18} />
+
+          </button>
+
+        </div>
+
+
+
 
 
 
