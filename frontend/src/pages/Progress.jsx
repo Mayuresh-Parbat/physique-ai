@@ -216,4 +216,39 @@ export default function Progress() {
           </div>
 
         </div>
+        
+        {/* Achievements */}
+
+        <div className="mt-20">
+
+          <div className="flex items-center gap-3 mb-8">
+
+            <Trophy className="text-yellow-400" />
+
+            <h2 className="text-3xl font-bold">
+              Achievements
+            </h2>
+
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+
+            {achievements.map((item) => (
+
+              <div
+                key={item}
+                className="rounded-2xl bg-slate-900 border border-slate-800 p-6 hover:border-cyan-500 transition"
+              >
+
+                <p className="text-lg font-semibold">
+                  {item}
+                </p>
+
+              </div>
+
+            ))}
+
+          </div>
+
+        </div>
 
