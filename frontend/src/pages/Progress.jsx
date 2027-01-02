@@ -82,3 +82,60 @@ export default function Progress() {
             title="Workout Streak"
             value={`${stats.workoutStreak} Days`}
           />
+          
+        </div>
+                <div className="grid lg:grid-cols-2 gap-8 mt-16">
+
+          {/* Weight Progress */}
+
+          <div className="rounded-3xl bg-slate-900 border border-slate-800 p-8">
+
+            <div className="flex items-center gap-3 mb-8">
+
+              <TrendingUp className="text-cyan-400" />
+
+              <h2 className="text-2xl font-bold">
+                Weight Progress
+              </h2>
+
+            </div>
+
+            <div className="space-y-5">
+
+              {weeklyWeight.map((item) => (
+
+                <div
+                  key={item.week}
+                  className="flex items-center justify-between"
+                >
+
+                  <span className="text-gray-400">
+                    {item.week}
+                  </span>
+
+                  <div className="flex items-center gap-3">
+
+                    <div className="w-56 h-3 rounded-full bg-slate-800 overflow-hidden">
+
+                      <div
+                        className="h-full bg-cyan-400 rounded-full"
+                        style={{
+                          width: `${(item.weight / 80) * 100}%`,
+                        }}
+                      />
+
+                    </div>
+
+                    <span className="font-bold">
+                      {item.weight} kg
+                    </span>
+
+                  </div>
+
+                </div>
+
+              ))}
+
+            </div>
+
+          </div>
