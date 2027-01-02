@@ -91,3 +91,46 @@ function Login() {
               />
 
             </div>
+            
+            <button
+              className="
+              w-full
+              bg-cyan-400
+              hover:bg-cyan-300
+              text-black
+              py-5
+              rounded-3xl
+              font-bold
+              text-xl
+              transition
+              duration-300
+              shadow-[0_0_30px_rgba(34,211,238,0.5)]
+            "
+            >
+              Login
+            </button>
+
+          </form>
+
+          <p className="text-slate-500 mt-8 text-center">
+
+            Don't have an account?{" "}
+
+            <Link
+              to="/register"
+              className="text-cyan-400 hover:text-cyan-300 font-semibold"
+            >
+              Create Account
+            </Link>
+
+          </p>
+
+        </div>
+
+      </motion.div>
+
+    </AuthLayout>
+  );
+}
+
+export default Login;
