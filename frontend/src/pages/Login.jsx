@@ -62,3 +62,32 @@ function Login() {
                 duration-300
               "
               />
+              
+            </div>
+
+            <div>
+
+              <label className="block mb-3 text-slate-300 font-medium">
+                Password
+              </label>
+
+              <input
+                type="password"
+                placeholder="Enter password"
+                className="
+                w-full
+                bg-white/[0.03]
+                border border-white/10
+                rounded-3xl
+                px-5
+                py-5
+                text-white
+                outline-none
+                focus:border-cyan-400
+                focus:bg-white/[0.05]
+                transition
+                duration-300
+              "
+              />
+
+            </div>
