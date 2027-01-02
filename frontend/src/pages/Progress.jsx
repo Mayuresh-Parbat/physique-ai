@@ -139,3 +139,46 @@ export default function Progress() {
             </div>
 
           </div>
+                  
+          {/* AI Insights */}
+
+          <div className="rounded-3xl bg-slate-900 border border-slate-800 p-8">
+
+            <div className="flex items-center gap-3 mb-8">
+
+              <Brain className="text-cyan-400" />
+
+              <h2 className="text-2xl font-bold">
+                AI Insights
+              </h2>
+
+            </div>
+
+            <div className="space-y-5">
+
+              <InsightCard
+                title="Fat Loss"
+                text="Excellent progress. Your weekly weight trend indicates sustainable fat loss."
+              />
+
+              <InsightCard
+                title="Recovery"
+                text="Recovery score is good. Continue sleeping at least 7-8 hours."
+              />
+
+              <InsightCard
+                title="Nutrition"
+                text="Protein intake is consistent. Increase vegetables for better micronutrients."
+              />
+
+              <InsightCard
+                title="Hydration"
+                text="You're drinking enough water. Keep it above 3L daily."
+              />
+
+            </div>
+
+          </div>
+
+        </div>
+
