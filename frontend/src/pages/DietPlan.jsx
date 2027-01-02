@@ -1405,6 +1405,55 @@ function MealCard({
           />
 
         </div>
+        
+
+        <button
+          onClick={onComplete}
+          className={`w-full mt-5 py-3 rounded-xl font-semibold transition ${
+            completed
+              ? "bg-green-500/10 text-green-400 border border-green-500/20"
+              : "bg-slate-800 text-slate-300 hover:bg-cyan-500 hover:text-black"
+          }`}
+        >
+
+          {completed
+            ? "Meal Completed ✓"
+            : "Mark Meal Complete"}
+
+        </button>
+
+      </div>
+
+    </div>
+  );
+}
+
+
+/* =============================================================
+   MACRO
+============================================================= */
+
+function Macro({
+  label,
+  value,
+}) {
+  return (
+    <div className="rounded-xl bg-slate-950 border border-slate-800 p-3 text-center">
+
+      <p className="text-[10px] text-slate-600 uppercase">
+        {label}
+      </p>
+
+      <p className="text-sm font-bold mt-1">
+        {value}
+      </p>
+
+    </div>
+  );
+}
+
+
+export default DietPlan;
 
 
 
